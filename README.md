@@ -327,7 +327,7 @@ Make sure the following software is installed:
 
 ```bash
 git clone https://github.com/kundanamani-23/KLH-CSE-2026-27-2420030558-EventConnect
-cd src
+cd KLH-CSE-2026-27-2420030558-EventConnect
 ```
 
 ### Database Setup
